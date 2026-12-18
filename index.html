@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/glaze/
-  Source: https://github.com/8bsite/nail-salon-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Glaze — gel nail studio on Example Street, Hackney · Demo by Digital Motion</title>
 <meta name="description" content="Glaze is a six-table gel nail studio in Hackney, London: glass, chrome, milk and bare finishes laid in thin cured layers, four artists and a three-week refill club.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Glaze — gel nail studio on Example Street, Hackney">
 <meta property="og:description" content="Glaze is a six-table gel nail studio in Hackney, London: glass, chrome, milk and bare finishes laid in thin cured layers, four artists and a three-week refill club.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/gabarito/v9/QGYtz_0dZAGKJJ4t3HtoW4U.woff2" as="font" type="font/woff2" crossorigin>
@@ -111,8 +104,8 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">@layer tokens, base, atoms, layout, sections, scenes;</style>
-<style data-8b-part="tokens">
+<style data-site-part="layers">@layer tokens, base, atoms, layout, sections, scenes;</style>
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #a6968f;
@@ -132,7 +125,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 @font-face { font-family: "Gabarito Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 90.9%; ascent-override: 103.4%; descent-override: 28.6%; line-gap-override: 0%; }
 @font-face { font-family: "Onest Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 105.5%; ascent-override: 91.9%; descent-override: 29.4%; line-gap-override: 0%; }
 @layer base {
@@ -151,12 +144,12 @@ button { cursor: pointer; }
 .skip:focus-visible { transform: none; }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
 .m-text { font-family: var(--font-2); font-size: 1rem; font-weight: 400; line-height: 1.6; letter-spacing: 0; text-transform: none; font-style: normal; }
 .m-text-2 { font-family: var(--font-1); font-size: clamp(2.4rem, 5vw, 4.6rem); font-weight: 700; line-height: .94; letter-spacing: .005em; text-transform: uppercase; font-style: normal; }
@@ -192,17 +185,17 @@ button { cursor: pointer; }
 textarea.m-field__control { min-height: 92px; resize: vertical; }
 }
 </style>
-<style data-8b-part="layout">
+<style data-site-part="layout">
 @layer layout {
 .wrap { width: min(100% - 2 * var(--space-1), 1240px); margin-inline: auto; }
 }
 </style>
-<style data-8b-part="section:nav">
+<style data-site-part="section:nav">
 @layer sections {
 #nav { position: fixed; inset: 0 0 auto; z-index: 50; pointer-events: none; }
 #nav .nav__bar { pointer-events: auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-inline: 12vw; padding: 3.2svh 3.6vw 0; border: 1px solid transparent; border-radius: var(--radius-1); transform: translateY(14svh); transition: transform .6s cubic-bezier(.2,.7,.2,1), background-color .4s, border-color .4s, padding .4s; }
 :root #nav:where(#nav:has(> .nav-mark-1):has(> .nav-mark-1.is-in)) .nav__bar { padding: 10px 18px 10px 22px; transform: translateY(12px); background: color-mix(in oklab, var(--color-4) 55%, transparent); border-color: color-mix(in oklab, var(--color-3) 30%, transparent); -webkit-backdrop-filter: blur(20px) saturate(1.2); backdrop-filter: blur(20px) saturate(1.2); }
-:root #nav:where(#nav:has(> .nav-mark-1):has(> .nav-mark-1.is-in)):where(#nav[data-8b-hidden]) .nav__bar { transform: translateY(-140%); }
+:root #nav:where(#nav:has(> .nav-mark-1):has(> .nav-mark-1.is-in)):where(#nav[data-site-hidden]) .nav__bar { transform: translateY(-140%); }
 #nav .nav__logo { display: inline-flex; align-items: baseline; gap: 10px; padding-block: 6px; }
 #nav .nav__mark { font-family: var(--font-1); font-weight: 700; font-size: 1.25rem; letter-spacing: .1em; line-height: 1; text-transform: uppercase; }
 #nav .nav__sub { font-family: var(--font-1); font-weight: 600; font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; line-height: 1; }
@@ -229,7 +222,7 @@ textarea.m-field__control { min-height: 92px; resize: vertical; }
 }
 @layer base { #nav :where(#site-menu[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
 </style>
-<style data-8b-part="section:opening">
+<style data-site-part="section:opening">
 @layer sections {
 #opening { position: relative; color: var(--color-3); }
 #opening .opening__field { perspective: 900px; position: sticky; top: 0; height: 100vh; height: 100svh; margin-bottom: -100vh; margin-bottom: -100svh; overflow: clip; background: linear-gradient(180deg, var(--color-1) 0%, color-mix(in oklab, var(--color-1) 55%, var(--color-2)) 45%, var(--color-2) 100%); }
@@ -295,7 +288,7 @@ textarea.m-field__control { min-height: 92px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:finishes">
+<style data-site-part="section:finishes">
 @layer sections {
 #finishes { position: relative; padding: 16vh 0 12vh; background: var(--color-2); color: var(--color-3); }
 #finishes .finishes__head { display: grid; grid-template-columns: 1.1fr 1fr; gap: 20px 6vw; align-items: end; margin-bottom: 9vh; }
@@ -320,7 +313,7 @@ textarea.m-field__control { min-height: 92px; resize: vertical; }
 #finishes .finishes-stage-room { display: contents; }
 }
 </style>
-<style data-8b-part="section:layers">
+<style data-site-part="section:layers">
 @layer sections {
 #layers { position: relative; overflow: clip; padding-top: 16vh; background: var(--color-4); color: var(--color-3); }
 #layers .layers__intro { display: grid; grid-template-columns: 1fr minmax(0, 27rem); gap: 20px 6vw; align-items: end; margin-bottom: 10vh; }
@@ -351,7 +344,7 @@ textarea.m-field__control { min-height: 92px; resize: vertical; }
 #layers .layers-stage-room { display: contents; }
 }
 </style>
-<style data-8b-part="section:studio">
+<style data-site-part="section:studio">
 @layer sections {
 #studio { position: relative; padding: 16vh 0 14vh; background: var(--color-8); color: var(--color-4); }
 #studio .studio__grid { display: grid; grid-template-columns: 40% 1fr; align-items: start; }
@@ -374,7 +367,7 @@ textarea.m-field__control { min-height: 92px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:artists">
+<style data-site-part="section:artists">
 @layer sections {
 #artists { position: relative; overflow: clip; padding: 16vh 0 14vh; background: var(--color-2); color: var(--color-3); }
 #artists .artists__orb { position: absolute; z-index: 0; right: -6vw; top: 6vh; width: 24vw; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 33% 28%, var(--color-6), var(--color-5) 42%, var(--color-7) 100%); }
@@ -397,7 +390,7 @@ textarea.m-field__control { min-height: 92px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:file">
+<style data-site-part="section:file">
 @layer sections {
 #file { position: relative; padding: 16vh 0 10vh; background: var(--color-6); color: var(--color-4); }
 #file .file__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6vw; align-items: start; }
@@ -422,7 +415,7 @@ textarea.m-field__control { min-height: 92px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:prices">
+<style data-site-part="section:prices">
 @layer sections {
 #prices { position: relative; overflow: clip; padding: 16vh 0 16vh; background: var(--color-8); color: var(--color-4); }
 #prices .prices__orb, #prices .prices__ring { position: absolute; z-index: 0; aspect-ratio: 1; border-radius: 50%; }
@@ -449,7 +442,7 @@ textarea.m-field__control { min-height: 92px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:club">
+<style data-site-part="section:club">
 @layer sections {
 #club { position: relative; overflow: clip; background: var(--color-2); color: var(--color-3); }
 #club .club__stage { position: relative; min-height: 100vh; min-height: 100svh; padding: 14vh 0 12vh; display: grid; align-content: center; }
@@ -475,7 +468,7 @@ textarea.m-field__control { min-height: 92px; resize: vertical; }
 #club .club-stage-room { display: contents; }
 }
 </style>
-<style data-8b-part="section:faq">
+<style data-site-part="section:faq">
 @layer sections {
 #faq { position: relative; overflow: clip; padding: 16vh 0 14vh; background: var(--color-8); color: var(--color-4); }
 #faq .faq__orb { position: absolute; z-index: 0; width: 18vw; aspect-ratio: 1; right: 12vw; top: 34%; border-radius: 50%; background: radial-gradient(circle at 33% 28%, var(--color-6), var(--color-5) 42%, var(--color-7) 100%); }
@@ -497,7 +490,7 @@ textarea.m-field__control { min-height: 92px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:visit">
+<style data-site-part="section:visit">
 @layer sections {
 #visit { position: relative; overflow: clip; padding: 18vh 0; background: linear-gradient(180deg, var(--color-1), var(--color-2)); color: var(--color-4); }
 #visit .visit__field { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
@@ -526,7 +519,7 @@ textarea.m-field__control { min-height: 92px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
 #footer { position: relative; overflow: clip; background: var(--color-4); color: var(--color-3); padding: 12vh 0 40px; }
 #footer .footer__mark { font-family: var(--font-1); font-weight: 700; text-transform: uppercase; line-height: .8; letter-spacing: .01em; font-size: min(30vw, (100vw - 2 * var(--space-1)) / (var(--len) * .74)); margin-bottom: 7vh; }
@@ -536,24 +529,24 @@ textarea.m-field__control { min-height: 92px; resize: vertical; }
 @media (max-width: 760px) { #footer .footer__grid { grid-template-columns: 1fr; } }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --motion-glint-surface-glint { syntax: '<percentage>'; inherits: true; initial-value: 140%; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 8.3%, 0.3555 10.4%, 0.4165 12.6%, 0.4731 14.8%, 0.5277 17.1%, 0.578 19.4%, 0.626 21.8%, 0.6699 24.2%, 0.7097 26.6%, 0.7473 29.1%, 0.7824 31.7%, 0.8137 34.3%, 0.8425 37%, 0.8669 39.6%, 0.8884 42.2%, 0.9085 45%, 0.9258 47.8%, 0.9409 50.7%, 0.9544 53.8%, 0.9658 57%, 0.9752 60.3%, 0.9883 67.1%, 0.9961 75%, 0.9994 84.3%, 1); --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.0266 18.8%, 0.0456 22.5%, 0.0703 26%, 0.1006 29.3%, 0.1373 32.5%, 0.1745 35.2%, 0.216 37.8%, 0.2638 40.4%, 0.3158 42.9%, 0.3645 45%, 0.4153 47%, 0.462 48.7%, 0.5521 51.8%, 0.6132 54.1%, 0.6753 56.7%, 0.7303 59.3%, 0.7822 62.1%, 0.8285 65%, 0.8689 68%, 0.9034 71.1%, 0.9289 73.9%, 0.9507 76.9%, 0.968 80%, 0.9814 83.3%, 0.9906 86.7%, 0.9965 90.4%, 0.9993 94.5%, 1); }
-[data-8b-motion~="rise"] .line__in { animation-name: motion-rise-line-in-translate; animation-duration: 0.95s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="rise"].is-in .line__in { animation-play-state: running; }
-[data-8b-motion~="drift"] { view-timeline: --motion-drift block; view-timeline-inset: 0; animation-name: motion-drift-translate; animation-timeline: --motion-drift; animation-range: cover 0% cover calc(50% - 5vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
-[data-8b-motion~="glint"] { animation-name: motion-glint---surface-glint; --surface-glint: var(--motion-glint-surface-glint); animation-duration: 1.4s; animation-delay: 0s; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="glint"].is-in { animation-play-state: running; }
+[data-site-motion~="rise"] .line__in { animation-name: motion-rise-line-in-translate; animation-duration: 0.95s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="rise"].is-in .line__in { animation-play-state: running; }
+[data-site-motion~="drift"] { view-timeline: --motion-drift block; view-timeline-inset: 0; animation-name: motion-drift-translate; animation-timeline: --motion-drift; animation-range: cover 0% cover calc(50% - 5vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-site-motion~="glint"] { animation-name: motion-glint---surface-glint; --surface-glint: var(--motion-glint-surface-glint); animation-duration: 1.4s; animation-delay: 0s; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="glint"].is-in { animation-play-state: running; }
 @keyframes motion-rise-line-in-translate { 0% { translate: 0px 110%; } 100% { translate: 0px 0px; } }
 @keyframes motion-drift-translate { 0% { translate: 0px var(--drift-translate-y-from, 48vh); } 100% { translate: 0px 0px; } }
 @keyframes motion-glint---surface-glint { 0% { --motion-glint-surface-glint: -40%; } 100% { --motion-glint-surface-glint: 140%; } }
-[data-8b-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
+[data-site-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
 }
 }
 </style>
-<style data-8b-part="scene:finishes" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:finishes" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
   #finishes { padding: 0; --finishes-room: calc(100cqh - 210px); --finishes-card: max(180px, min(max(25vw, 280px), 360px, var(--finishes-room) / 1.25)); --finishes-gap: calc(var(--finishes-card) * .42); --finishes-window: calc(var(--finishes-card) + 128px); --finishes-pin: 1.5; }
@@ -581,7 +574,7 @@ html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 
 }
 }
 </style>
-<style data-8b-part="scene:layers" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:layers" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --layers-surface-glint { syntax: '<percentage>'; inherits: true; initial-value: 140%; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -615,7 +608,7 @@ html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 
 }
 }
 </style>
-<style data-8b-part="scene:studio" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:studio" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0313 12.5%, 0.0487 15.6%, 0.0699 18.7%, 0.095 21.8%, 0.125 25%, 0.1602 28.3%, 0.201 31.7%, 0.2464 35.1%, 0.2964 38.5%, 0.3478 41.7%, 0.4032 44.9%, 0.4551 47.7%, 0.5713 53.7%, 0.6163 56.2%, 0.6589 58.7%, 0.7066 61.7%, 0.7508 64.7%, 0.7913 67.7%, 0.8295 70.8%, 0.8689 74.4%, 0.9041 78.1%, 0.933 81.7%, 0.9574 85.4%, 0.9758 89%, 0.9893 92.7%, 0.9973 96.3%, 1); }
@@ -627,7 +620,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:file" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:file" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --file-step-fill { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -653,7 +646,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:club" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:club" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --club-surface-glint { syntax: '<percentage>'; inherits: true; initial-value: 140%; }
 @property --club-front-rise { syntax: '<number>'; inherits: false; initial-value: 1; }
 @property --club-front-turn { syntax: '<number>'; inherits: false; initial-value: 0; }
@@ -681,7 +674,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:visit" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:visit" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0313 12.5%, 0.0487 15.6%, 0.0699 18.7%, 0.095 21.8%, 0.125 25%, 0.1602 28.3%, 0.201 31.7%, 0.2464 35.1%, 0.2964 38.5%, 0.3478 41.7%, 0.4032 44.9%, 0.4551 47.7%, 0.5713 53.7%, 0.6163 56.2%, 0.6589 58.7%, 0.7066 61.7%, 0.7508 64.7%, 0.7913 67.7%, 0.8295 70.8%, 0.8689 74.4%, 0.9041 78.1%, 0.933 81.7%, 0.9574 85.4%, 0.9758 89%, 0.9893 92.7%, 0.9973 96.3%, 1); }
@@ -701,7 +694,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer sections {
   #opening .opening__pane { animation: opening-pane 1.1s cubic-bezier(.2,.7,.2,1) backwards; }
@@ -723,7 +716,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 <body>
 <a class="skip m-text-3" href="#main">Skip to content</a>
 <!-- navigation: glass top bar: Glaze wordmark with a nail studio line, five section links, menu button on phones; hides on scroll down -->
-<header class="nav is-docked" id="nav" data-8b-section="navigation" data-8b-bar="hide" data-8b-bar-after="16px">
+<header class="nav is-docked" id="nav" data-site-section="navigation" data-site-bar="hide" data-site-bar-after="16px">
   <div class="nav__bar">
     <a class="nav__logo" href="#opening"><span class="nav__mark">Glaze</span><span class="nav__sub">nail studio</span></a>
     <nav class="nav__links" aria-label="Main">
@@ -748,14 +741,14 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       <a href="#visit">Visit</a>
     </nav>
     <div class="menu__foot">
-      <a data-8b-placeholder="phone" class="m-link" href="tel:+442000000000">+44 20 0000 0000</a>
+      <a data-site-placeholder="phone" class="m-link" href="tel:+442000000000">+44 20 0000 0000</a>
       <p class="m-text">1 Example Street, London E8</p>
     </div>
   </div>
-<span class="mark nav-mark-2" data-8b-motion="mark" data-8b-enter="0% toggle" style="top: 23px" aria-hidden="true" hidden></span><span class="mark nav-mark-1" data-8b-motion="mark" data-8b-enter="0% toggle" style="top: 23px" aria-hidden="true" hidden></span></header>
+<span class="mark nav-mark-2" data-site-motion="mark" data-site-enter="0% toggle" style="top: 23px" aria-hidden="true" hidden></span><span class="mark nav-mark-1" data-site-motion="mark" data-site-enter="0% toggle" style="top: 23px" aria-hidden="true" hidden></span></header>
 <main id="main">
 <!-- opening: one screen: a peach glass pane with the heading "Layers, not coats", a paragraph, a Book a chair button and a link, beside a photo of orange gel nails, over floating orbs and rings (animation: scene:opening) -->
-<section class="opening" id="opening" data-8b-section="opening" aria-labelledby="opening-title">
+<section class="opening" id="opening" data-site-section="opening" aria-labelledby="opening-title">
   <div class="opening__field" aria-hidden="true" data-loop>
     <span class="orb orb--low"><span class="orb__move"><span class="orb__body"></span></span></span>
     <span class="ring ring--top"><span class="ring__body"></span></span>
@@ -774,13 +767,13 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- finishes: six finishes as cards with photo, name, a line and a from-price (demo: Glass, Chrome, Milk, Bare, Duo, Sculpt), sliding through a window in frosted glass (animation: scene:finishes) -->
-<section class="finishes" id="finishes" data-8b-section="finishes">
+<section class="finishes" id="finishes" data-site-section="finishes">
   <div class="finishes-stage-room"><div class="finishes__stage">
     <div class="wrap finishes__head">
-      <h2 class="m-text-2" data-8b-motion="rise" data-8b-split="lines">Six finishes, one gloss</h2>
+      <h2 class="m-text-2" data-site-motion="rise" data-site-split="lines">Six finishes, one gloss</h2>
       <p class="m-text-4">Every set starts on the same clear base. What changes is what we lay inside the glass, and how many layers it takes.</p>
     </div>
-    <div class="finishes__lane"><ol class="finishes__track" data-8b-items data-8b-box="finishes-track@section">
+    <div class="finishes__lane"><ol class="finishes__track" data-site-items data-site-box="finishes-track@section">
       <li class="finish">
         <figure class="finish__photo"><img src="https://images.unsplash.com/photo-1645566372784-7d017ad7643b?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8cmVkJTIwbmFpbHN8ZW58MXwxfHx8MTc5MTQxMDQxMHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=560&amp;q=60" alt="Long almond nails in deep glossy red against a black ground" width="1200" height="1800" loading="lazy"></figure>
         <div class="finish__text"><h3 class="m-text-5">Glass</h3><p class="m-text">Sheer, high-shine colour in three passes, so the light goes through it and back.</p><p class="m-text-3 finish__price">From £42</p></div>
@@ -810,14 +803,14 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div><div class="finishes-stage-room-space" aria-hidden="true" hidden></div></div>
 </section>
 <!-- layers: a photo of a nail artist at work with four smoked glass sheets laid over its edge (demo: Prep, Base, Colour, Seal) (animation: scene:layers) -->
-<section class="layers" id="layers" data-8b-section="layers">
+<section class="layers" id="layers" data-site-section="layers">
   <div class="wrap layers__intro">
-    <h2 class="m-text-2" data-8b-motion="rise" data-8b-split="lines">Built in four layers</h2>
+    <h2 class="m-text-2" data-site-motion="rise" data-site-split="lines">Built in four layers</h2>
     <p class="m-text-4">A set takes fifty to eighty minutes. Most of it is waiting for the lamp, and we never rush the lamp.</p>
   </div>
   <div class="layers-stage-room"><div class="layers__stage">
     <figure class="layers__photo"><img src="https://images.unsplash.com/photo-1659391542239-9648f307c0b1?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8bmFpbCUyMHRlY2huaWNpYW58ZW58MXwwfHx8MTc5MTQxMDM4Mnww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1210&amp;q=60" alt="A nail artist brushing pale gel onto a client's nails, her own nails in teal" width="1200" height="798" loading="lazy"></figure>
-      <ol class="layers__sheets" data-8b-items data-8b-fixed="4">
+      <ol class="layers__sheets" data-site-items data-site-fixed="4">
         <li class="sheet m-surface"><span class="m-text-3">Layer 1</span><h3 class="m-text-5">Prep</h3><p class="m-text">Cuticles pushed back, never cut. The surface buffed just enough for gel to hold.</p></li>
         <li class="sheet m-surface"><span class="m-text-3">Layer 2</span><h3 class="m-text-5">Base</h3><p class="m-text">A thin structured base levels each nail and carries its shape.</p></li>
         <li class="sheet m-surface"><span class="m-text-3">Layer 3</span><h3 class="m-text-5">Colour</h3><p class="m-text">Two or three sheer passes, each cured for sixty seconds before the next.</p></li>
@@ -826,14 +819,14 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div><div class="layers-stage-room-space" aria-hidden="true" hidden></div></div>
 </section>
 <!-- studio: a photo of the waiting corner in a sticky frame beside three glass notes (demo: The sofa, The side table, The long window) (animation: scene:studio) -->
-<section class="studio" id="studio" data-8b-section="studio">
+<section class="studio" id="studio" data-site-section="studio">
   <div class="wrap studio__grid">
     <div class="studio__notes">
       <div class="studio__intro">
-        <h2 class="m-text-2" data-8b-motion="rise" data-8b-split="lines">The room on Example Street</h2>
+        <h2 class="m-text-2" data-site-motion="rise" data-site-split="lines">The room on Example Street</h2>
         <p class="m-text-4">Six tables along one long window, a low sofa for waiting and nothing louder than a murmur. Weekday mornings from ten to eleven are talk-free.</p>
       </div>
-      <ol class="studio__list" data-8b-items>
+      <ol class="studio__list" data-site-items>
         <li class="note m-surface-3"><h3 class="m-text-5">The sofa</h3><p class="m-text">Wait here with tea, or bring a friend along: the second chair at every table is for them.</p></li>
         <li class="note m-surface-3"><h3 class="m-text-5">The side table</h3><p class="m-text">Pot tea, oat milk and a dish of clementines. Your hands stay free while the lamp does its work.</p></li>
         <li class="note m-surface-3"><h3 class="m-text-5">The long window</h3><p class="m-text">Daylight from nine until four, so the colour you choose is the colour you will see outside.</p></li>
@@ -843,44 +836,44 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- artists: four artists as glass strips with name, specialty and working days, each with a photo of their work (demo: Mara Osei, Juno Bell, Ines Varga, Theo Lam) -->
-<section class="artists" id="artists" data-8b-section="artists">
-  <span class="artists__orb" aria-hidden="true" data-8b-motion="drift" data-depth="1.6" style="--drift-translate-y-from: 48vh"></span>
+<section class="artists" id="artists" data-site-section="artists">
+  <span class="artists__orb" aria-hidden="true" data-site-motion="drift" data-depth="1.6" style="--drift-translate-y-from: 48vh"></span>
   <div class="wrap">
     <div class="artists__head">
-      <h2 class="m-text-2" data-8b-motion="rise" data-8b-split="lines">Four people, six tables</h2>
+      <h2 class="m-text-2" data-site-motion="rise" data-site-split="lines">Four people, six tables</h2>
       <p class="m-text-4">Each artist keeps her own lamp and her own regulars. Book one by name, or tell us the finish and we will match you.</p>
     </div>
-    <ul class="artists__list" data-8b-items>
+    <ul class="artists__list" data-site-items>
       <li class="artist">
         <figure class="artist__photo"><img src="https://images.unsplash.com/photo-1735236007245-9dc6e28bbe56?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8bmFpbCUyMGFydHxlbnwxfDB8fHwxNzkxNDEwMzgwfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="Nails hand-painted with white winter trees on blue and grey" width="1200" height="933" loading="lazy"></figure>
-        <div class="artist__strip m-surface" data-8b-motion="glint" data-8b-enter="75%"><h3 class="m-text-2 artist__name">Mara Osei</h3><div class="artist__meta"><p class="m-text-3">Hand-painting and fine line</p><p class="m-text-3">Tuesday to Saturday</p></div></div>
+        <div class="artist__strip m-surface" data-site-motion="glint" data-site-enter="75%"><h3 class="m-text-2 artist__name">Mara Osei</h3><div class="artist__meta"><p class="m-text-3">Hand-painting and fine line</p><p class="m-text-3">Tuesday to Saturday</p></div></div>
       </li>
       <li class="artist">
         <figure class="artist__photo"><img src="https://images.unsplash.com/photo-1777288390469-828f8816231c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTZ8fG5haWwlMjBhcnR8ZW58MXwwfHx8MTc5MTQxMDM4MHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=540&amp;q=60" alt="Almond nails in black, silver and gold metallic patterns, with chunky gold rings" width="1200" height="724" loading="lazy"></figure>
-        <div class="artist__strip m-surface" data-8b-motion="glint" data-8b-enter="75%"><h3 class="m-text-2 artist__name">Juno Bell</h3><div class="artist__meta"><p class="m-text-3">Chrome and metallics</p><p class="m-text-3">Wednesday to Sunday</p></div></div>
+        <div class="artist__strip m-surface" data-site-motion="glint" data-site-enter="75%"><h3 class="m-text-2 artist__name">Juno Bell</h3><div class="artist__meta"><p class="m-text-3">Chrome and metallics</p><p class="m-text-3">Wednesday to Sunday</p></div></div>
       </li>
       <li class="artist">
         <figure class="artist__photo"><img src="https://images.unsplash.com/photo-1704757671022-e023c45c9d2f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OXx8ZnJlbmNoJTIwbWFuaWN1cmV8ZW58MXwwfHx8MTc5MTQxMDM4MHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=490&amp;q=60" alt="Soft white ombre nails beside two pink orchid flowers" width="1200" height="800" loading="lazy"></figure>
-        <div class="artist__strip m-surface" data-8b-motion="glint" data-8b-enter="75%"><h3 class="m-text-2 artist__name">Ines Varga</h3><div class="artist__meta"><p class="m-text-3">Nail health and bare sets</p><p class="m-text-3">Tuesday to Friday</p></div></div>
+        <div class="artist__strip m-surface" data-site-motion="glint" data-site-enter="75%"><h3 class="m-text-2 artist__name">Ines Varga</h3><div class="artist__meta"><p class="m-text-3">Nail health and bare sets</p><p class="m-text-3">Tuesday to Friday</p></div></div>
       </li>
       <li class="artist">
         <figure class="artist__photo"><img src="https://images.unsplash.com/photo-1748163432725-454f46f68340?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MjZ8fG1hbmljdXJlfGVufDF8MXx8fDE3OTE0MTA0MTF8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="Two hands with short glossy red nails against a pale wall" width="1200" height="1800" loading="lazy" style="object-position: 50% 30%"></figure>
-        <div class="artist__strip m-surface" data-8b-motion="glint" data-8b-enter="75%"><h3 class="m-text-2 artist__name">Theo Lam</h3><div class="artist__meta"><p class="m-text-3">Sculpted length</p><p class="m-text-3">Thursday to Sunday</p></div></div>
+        <div class="artist__strip m-surface" data-site-motion="glint" data-site-enter="75%"><h3 class="m-text-2 artist__name">Theo Lam</h3><div class="artist__meta"><p class="m-text-3">Sculpted length</p><p class="m-text-3">Thursday to Sunday</p></div></div>
       </li>
     </ul>
   </div>
 </section>
 <!-- file: a heading with a photo on a sticky column, and four numbered care notes passing a turning ring (demo: Oil at night, File one way, Gloves at the sink, Back at three weeks) (animation: scene:file) -->
-<section class="file" id="file" data-8b-section="file">
+<section class="file" id="file" data-site-section="file">
   <div class="wrap file__grid">
     <div class="file__lead">
-      <h2 class="m-text-2" data-8b-motion="rise" data-8b-split="lines">Your file is yours</h2>
+      <h2 class="m-text-2" data-site-motion="rise" data-site-split="lines">Your file is yours</h2>
       <p class="m-text-4">Your first visit ends with a glass file etched with your initials. It waits in a drawer here between visits, or goes home with you. Never shared, never thrown away.</p>
       <figure class="file__photo"><img src="https://images.unsplash.com/photo-1706040285481-28cc91e92c36?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8bmFpbCUyMGZpbGV8ZW58MXwwfHx8MTc5MTQxMDQwN3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=560&amp;q=60" alt="A nail artist shaping a client's red nails with a lilac file" width="1200" height="800" loading="lazy"></figure>
     </div>
     <div class="file__care">
       <span class="file__ring" aria-hidden="true"><span class="file__ring-body"></span></span>
-      <ol class="file__notes" data-8b-items data-8b-fixed="4">
+      <ol class="file__notes" data-site-items data-site-fixed="4">
         <li class="care"><span class="m-text-3 care__step">1</span><h3 class="m-text-5">Oil at night</h3><p class="m-text">A drop of cuticle oil before bed keeps the edges sealed and stops them lifting.</p></li>
         <li class="care"><span class="m-text-3 care__step">2</span><h3 class="m-text-5">File one way</h3><p class="m-text">Short strokes in one direction with your own glass file. Sawing back and forth splits the edge.</p></li>
         <li class="care"><span class="m-text-3 care__step">3</span><h3 class="m-text-5">Gloves at the sink</h3><p class="m-text">Hot water and washing-up liquid soften gel faster than anything else you will do all week.</p></li>
@@ -890,19 +883,19 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- prices: one light glass price sheet with three groups, Hands, Feet and Extras, over orbs and a ring -->
-<section class="prices" id="prices" data-8b-section="prices">
-  <span class="prices__orb prices__orb--a" aria-hidden="true" data-8b-motion="drift" data-depth="1.5" style="--drift-translate-y-from: 45vh"></span>
-  <span class="prices__ring" aria-hidden="true" data-8b-motion="drift" data-depth="2.2" style="--drift-translate-y-from: 66vh"><span class="prices__ring-body"></span></span>
-  <span class="prices__orb prices__orb--b" aria-hidden="true" data-8b-motion="drift" data-depth="-1" style="--drift-translate-y-from: -30vh"></span>
+<section class="prices" id="prices" data-site-section="prices">
+  <span class="prices__orb prices__orb--a" aria-hidden="true" data-site-motion="drift" data-depth="1.5" style="--drift-translate-y-from: 45vh"></span>
+  <span class="prices__ring" aria-hidden="true" data-site-motion="drift" data-depth="2.2" style="--drift-translate-y-from: 66vh"><span class="prices__ring-body"></span></span>
+  <span class="prices__orb prices__orb--b" aria-hidden="true" data-site-motion="drift" data-depth="-1" style="--drift-translate-y-from: -30vh"></span>
   <div class="wrap prices__inner">
     <div class="prices__head">
-      <h2 class="m-text-2" data-8b-motion="rise" data-8b-split="lines">Prices</h2>
+      <h2 class="m-text-2" data-site-motion="rise" data-site-split="lines">Prices</h2>
       <p class="m-text-4">Every price includes soaking off our own gel and a short hand massage. Card or phone payment only.</p>
     </div>
-    <div class="prices__sheet m-surface-3" data-8b-motion="glint" data-8b-enter="75%">
+    <div class="prices__sheet m-surface-3" data-site-motion="glint" data-site-enter="75%">
       <div class="prices__group">
         <h3 class="m-text-5">Hands</h3>
-        <dl class="prices__list" data-8b-items>
+        <dl class="prices__list" data-site-items>
           <div class="price"><dt class="m-text">Glass gel manicure</dt><dd class="m-text">£42</dd></div>
           <div class="price"><dt class="m-text">Milk with painted detail</dt><dd class="m-text">£48</dd></div>
           <div class="price"><dt class="m-text">Duo, two colours a hand</dt><dd class="m-text">£50</dd></div>
@@ -916,7 +909,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       <div class="prices__col">
         <div class="prices__group">
           <h3 class="m-text-5">Feet</h3>
-          <dl class="prices__list" data-8b-items>
+          <dl class="prices__list" data-site-items>
             <div class="price"><dt class="m-text">Gel pedicure</dt><dd class="m-text">£48</dd></div>
             <div class="price"><dt class="m-text">Bare pedicure, no colour</dt><dd class="m-text">£36</dd></div>
             <div class="price"><dt class="m-text">Hands and feet together</dt><dd class="m-text">£82</dd></div>
@@ -924,7 +917,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
         </div>
         <div class="prices__group">
           <h3 class="m-text-5">Extras</h3>
-          <dl class="prices__list" data-8b-items>
+          <dl class="prices__list" data-site-items>
             <div class="price"><dt class="m-text">Hand-painted art, per nail</dt><dd class="m-text">£3–8</dd></div>
             <div class="price"><dt class="m-text">Repair, one nail</dt><dd class="m-text">£6</dd></div>
             <div class="price"><dt class="m-text">Paraffin hand soak</dt><dd class="m-text">£10</dd></div>
@@ -935,11 +928,11 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- club: a membership card that turns over: front with price, back with five perks (demo: £39 a month) (animation: scene:club) -->
-<section class="club" id="club" data-8b-section="club">
+<section class="club" id="club" data-site-section="club">
   <div class="club-stage-room"><div class="club__stage">
     <span class="club__orb" aria-hidden="true"></span>
     <div class="wrap club__head">
-      <h2 class="m-text-2" data-8b-motion="rise" data-8b-split="lines">The three-week club</h2>
+      <h2 class="m-text-2" data-site-motion="rise" data-site-split="lines">The three-week club</h2>
       <p class="m-text-4">Your next set booked before you leave, every time, for one monthly price.</p>
     </div>
     <div class="wrap club__cards">
@@ -950,7 +943,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       </article>
       <article class="club__card club__card--back m-surface">
         <div class="club__brand"><h3 class="m-text-5">What it includes</h3><span class="m-text-3">Card two of two</span></div>
-        <ul class="club__perks" data-8b-items>
+        <ul class="club__perks" data-site-items>
           <li class="m-text">A refill or new colour every three weeks</li>
           <li class="m-text">First pick of the Saturday tables</li>
           <li class="m-text">Your glass file kept here and cleaned each visit</li>
@@ -963,14 +956,14 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div><div class="club-stage-room-space" aria-hidden="true" hidden></div></div>
 </section>
 <!-- faq: five questions and answers as native <details> rows on light glass, with an orb behind and a sticky heading -->
-<section class="faq" id="faq" data-8b-section="faq">
-  <span class="faq__orb" aria-hidden="true" data-8b-motion="drift" data-depth="1.8" style="--drift-translate-y-from: 54vh"></span>
+<section class="faq" id="faq" data-site-section="faq">
+  <span class="faq__orb" aria-hidden="true" data-site-motion="drift" data-depth="1.8" style="--drift-translate-y-from: 54vh"></span>
   <div class="wrap faq__grid">
     <div class="faq__head">
-      <h2 class="m-text-2" data-8b-motion="rise" data-8b-split="lines">Before you come</h2>
+      <h2 class="m-text-2" data-site-motion="rise" data-site-split="lines">Before you come</h2>
       <p class="m-text-4">Anything else, ask at the desk or write to us. We answer the same day.</p>
     </div>
-    <div class="faq__list" data-8b-items>
+    <div class="faq__list" data-site-items>
       <details class="faq__item m-surface-3"><summary class="m-text-5">How long does a set last?</summary><p class="m-text">Three weeks on most nails, up to four for a bare builder set. Refill before the growth gap reaches a millimetre and a half.</p></details>
       <details class="faq__item m-surface-3"><summary class="m-text-5">Will gel damage my nails?</summary><p class="m-text">Careless removal does, not the gel. We soak and lift, never drill into your own nail, and Ines runs bare sets for nails that need a rest.</p></details>
       <details class="faq__item m-surface-3"><summary class="m-text-5">Can I bring my own design?</summary><p class="m-text">Yes. Add a photo to your booking note so we can set aside time for the painting and pick the right artist.</p></details>
@@ -980,7 +973,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- visit: one peach glass pane with address, hours, phone, email and a booking request form, over an orb, a ring and a dot (animation: scene:visit) -->
-<section class="visit" id="visit" data-8b-section="visit">
+<section class="visit" id="visit" data-site-section="visit">
   <div class="visit__field" aria-hidden="true">
     <span class="visit__dot"></span>
     <span class="visit__ring"><span class="visit__ring-body"></span></span>
@@ -989,15 +982,15 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   <div class="wrap">
     <div class="visit__pane m-surface-2">
       <div class="visit__info">
-        <h2 class="m-text-2" data-8b-motion="rise" data-8b-split="lines">Book a chair</h2>
+        <h2 class="m-text-2" data-site-motion="rise" data-site-split="lines">Book a chair</h2>
         <p class="m-text-4">Send a request and we call back within the day with a time. Or ring us, or simply come in.</p>
         <dl class="visit__facts">
           <div><dt class="m-text-3">Studio</dt><dd class="m-text">1 Example Street, London E8 0AA, five minutes from Hackney Central</dd></div>
           <div><dt class="m-text-3">Hours</dt><dd class="m-text">Tuesday to Friday 10–20, Saturday 9–18, Sunday 11–17, Monday closed</dd></div>
-          <div><dt class="m-text-3">Talk to us</dt><dd class="m-text"><a data-8b-placeholder="phone" class="m-link" href="tel:+442000000000">+44 20 0000 0000</a> · <a data-8b-placeholder="email" class="m-link" href="mailto:hello@glaze.example">hello@glaze.example</a></dd></div>
+          <div><dt class="m-text-3">Talk to us</dt><dd class="m-text"><a data-site-placeholder="phone" class="m-link" href="tel:+442000000000">+44 20 0000 0000</a> · <a data-site-placeholder="email" class="m-link" href="mailto:hello@glaze.example">hello@glaze.example</a></dd></div>
         </dl>
       </div>
-      <form data-8b-placeholder="form" class="visit__form" action="#" method="post" data-sent="Thank you. We will call you within the day to fix a time.">
+      <form data-site-placeholder="form" class="visit__form" action="#" method="post" data-sent="Thank you. We will call you within the day to fix a time.">
         <label class="m-field"><span class="m-field__label">Name</span><input class="m-field__control" name="name" type="text" autocomplete="name" required></label>
         <label class="m-field"><span class="m-field__label">Phone</span><input class="m-field__control" name="phone" type="tel" autocomplete="tel" required></label>
         <label class="m-field"><span class="m-field__label">Finish</span><select class="m-field__control" name="finish"><option>Not sure yet</option><option>Glass</option><option>Chrome</option><option>Milk</option><option>Bare</option><option>Duo</option><option>Sculpt</option><option>Pedicure</option></select></label>
@@ -1010,10 +1003,10 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 </main>
-<!-- footer: dark footer: large wordmark filling the width, studio name with address and hours, section links, phone, email and Instagram, copyright with the Design: 8B credit -->
-<footer class="footer" id="footer" data-8b-section="footer">
+
+<footer class="footer" id="footer" data-site-section="footer">
   <div class="wrap">
-    <p class="footer__mark" style="--len:5" data-8b-motion="rise" data-8b-split="lines">Glaze</p>
+    <p class="footer__mark" style="--len:5" data-site-motion="rise" data-site-split="lines">Glaze</p>
     <div class="footer__grid">
       <div>
         <p class="m-text-5">Glaze nail studio</p>
@@ -1028,23 +1021,23 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
         <a class="m-link-2" href="#visit">Visit</a>
       </nav>
       <div class="footer__links">
-        <a data-8b-placeholder="phone" class="m-link-2" href="tel:+442000000000">+44 20 0000 0000</a>
-        <a data-8b-placeholder="email" class="m-link-2" href="mailto:hello@glaze.example">hello@glaze.example</a>
-        <a data-8b-placeholder="social" class="m-link-2" href="https://www.instagram.com/">Instagram</a>
+        <a data-site-placeholder="phone" class="m-link-2" href="tel:+442000000000">+44 20 0000 0000</a>
+        <a data-site-placeholder="email" class="m-link-2" href="mailto:hello@glaze.example">hello@glaze.example</a>
+        <a data-site-placeholder="social" class="m-link-2" href="https://www.instagram.com/">Instagram</a>
       </div>
     </div>
-    <div class="footer__base m-text-3"><span>© 2026 Glaze nail studio · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></span><a class="m-link-2" href="#opening">Back to the top</a></div>
+    <div class="footer__base m-text-3"><span>© 2026 Glaze nail studio</span><a class="m-link-2" href="#opening">Back to the top</a></div>
   </div>
 </footer>
 
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1059,17 +1052,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1087,15 +1080,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1135,8 +1128,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1148,11 +1141,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1199,22 +1192,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1225,10 +1218,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -1237,14 +1230,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
